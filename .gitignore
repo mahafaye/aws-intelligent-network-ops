@@ -1,0 +1,6 @@
+terraform/.terraform/
+terraform/modules/lambda/python/
+terraform/modules/lambda/*.zip
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/.terraform/
